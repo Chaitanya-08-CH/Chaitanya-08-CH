@@ -1,0 +1,31 @@
+{
+  "scanned_on": "2026-12-26",
+  "secrets": 0,
+  "vulnerabilities": 0,
+  "repos": [
+    {
+      "name": "llm-security-harness",
+      "commits": 7,
+      "packages": 5,
+      "tests": "success"
+    },
+    {
+      "name": "claimsdesk",
+      "commits": 15,
+      "packages": 377,
+      "tests": "success"
+    },
+    {
+      "name": "claimsdesk-test-automation",
+      "commits": 14,
+      "packages": 138,
+      "tests": "success"
+    },
+    {
+      "name": "cloud-security-data-lake",
+      "commits": 1,
+      "packages": 9,
+      "tests": "success"
+    }
+  ]
+}
