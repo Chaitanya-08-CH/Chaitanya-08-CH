@@ -4,6 +4,24 @@
   "vulnerabilities": 0,
   "repos": [
     {
+      "name": "claimsdesk-test-automation",
+      "commits": 15,
+      "packages": 138,
+      "tests": "success"
+    },
+    {
+      "name": "iam-access-review-copilot",
+      "commits": 14,
+      "packages": 77,
+      "tests": "success"
+    },
+    {
+      "name": "claimsdesk",
+      "commits": 30,
+      "packages": 377,
+      "tests": "success"
+    },
+    {
       "name": "cloud-security-data-lake",
       "commits": 1,
       "packages": 9,
@@ -13,24 +31,6 @@
       "name": "llm-security-harness",
       "commits": 7,
       "packages": 5,
-      "tests": "success"
-    },
-    {
-      "name": "claimsdesk",
-      "commits": 15,
-      "packages": 377,
-      "tests": "success"
-    },
-    {
-      "name": "claimsdesk-test-automation",
-      "commits": 14,
-      "packages": 138,
-      "tests": "success"
-    },
-    {
-      "name": "iam-access-review-copilot",
-      "commits": 14,
-      "packages": 77,
       "tests": "success"
     }
   ]
