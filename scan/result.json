@@ -4,6 +4,12 @@
   "vulnerabilities": 0,
   "repos": [
     {
+      "name": "cloud-security-data-lake",
+      "commits": 1,
+      "packages": 9,
+      "tests": "success"
+    },
+    {
       "name": "llm-security-harness",
       "commits": 7,
       "packages": 5,
@@ -25,12 +31,6 @@
       "name": "iam-access-review-copilot",
       "commits": 14,
       "packages": 77,
-      "tests": "success"
-    },
-    {
-      "name": "cloud-security-data-lake",
-      "commits": 1,
-      "packages": 9,
       "tests": "success"
     }
   ]
