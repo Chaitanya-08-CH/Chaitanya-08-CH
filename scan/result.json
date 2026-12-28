@@ -1,24 +1,24 @@
 {
-  "scanned_on": "2026-12-26",
+  "scanned_on": "2026-12-28",
   "secrets": 0,
   "vulnerabilities": 0,
   "repos": [
     {
       "name": "claimsdesk-test-automation",
-      "commits": 15,
+      "commits": 16,
       "packages": 138,
       "tests": "success"
     },
     {
-      "name": "iam-access-review-copilot",
-      "commits": 14,
-      "packages": 77,
+      "name": "claimsdesk",
+      "commits": 16,
+      "packages": 377,
       "tests": "success"
     },
     {
-      "name": "claimsdesk",
-      "commits": 30,
-      "packages": 377,
+      "name": "iam-access-review-copilot",
+      "commits": 15,
+      "packages": 77,
       "tests": "success"
     },
     {
